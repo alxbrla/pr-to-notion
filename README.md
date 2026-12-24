@@ -41,6 +41,17 @@ The pull requests will appear on your linked tasks in Notion. You can then add N
 
 ### 1. Notion Configuration
 
+#### Option A: duplicate the template
+
+1. Create a new integration at [Notion Integrations](https://www.notion.so/my-integrations) and copy the Internal Integration Secret
+2. Duplicate the [PR to Notion template](https://alxblra.notion.site/PR-to-Notion-template-4405c610c1bf81b99960db541a497a8d) into your workspace. It contains a tasks database and a GitHub PRs database, already linked together
+3. Share the duplicated page with the integration
+4. Copy the ID of each database from its URL, then go to [GitHub Token Setup](#2-github-token-setup)
+
+#### Option B: use your own databases
+
+Follow the two sections below to create the GitHub PRs database and connect your existing tasks database.
+
 #### Notion GitHub PRs database
 
 1. Create a new integration at [Notion Integrations](https://www.notion.so/my-integrations)
@@ -75,9 +86,9 @@ The pull requests will appear on your linked tasks in Notion. You can then add N
 ### 3. Add GitHub Secrets
 
 Add these secrets to your repository (Settings → Secrets and variables → Actions → New repository secret):
-- `NOTION_TOKEN`: Your Notion Internal Integration Secret from step 1.2
-- `NOTION_TICKETS_DB`: Your Notion tasks database ID from step 1 (tasks database)
-- `NOTION_PRS_DB`: Your Notion GitHub PRs database ID from step 1.5
+- `NOTION_TOKEN`: Your Notion Internal Integration Secret
+- `NOTION_TICKETS_DB`: Your Notion tasks database ID
+- `NOTION_PRS_DB`: Your Notion GitHub PRs database ID
 
 ## Usage
 
