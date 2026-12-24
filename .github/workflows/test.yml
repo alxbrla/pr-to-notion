@@ -2,13 +2,13 @@ name: Test PR to Notion
 
 on:
   pull_request:
-    types: [opened, edited, reopened, synchronize, merged, closed]
+    types: [opened, edited, reopened, synchronize, closed]
 
 jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - uses: alxbrla/pr-to-notion@v1.12
+      - uses: alxbrla/pr-to-notion@v1.0.0
         with:
           notion_token: ${{ secrets.NOTION_TOKEN }}
           notion_tasks_db_id: ${{ secrets.NOTION_TICKETS_DB }}
