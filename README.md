@@ -105,7 +105,7 @@ jobs:
   sync:
     runs-on: ubuntu-latest
     steps:
-      - uses: alxbrla/pr-to-notion@v1.0.0
+      - uses: alxbrla/pr-to-notion@v1
         with:
           notion_token: ${{ secrets.NOTION_TOKEN }}
           notion_tasks_db_id: ${{ secrets.NOTION_TICKETS_DB }}
@@ -133,7 +133,7 @@ Replace the `notion_property_task_id` value with the ID property name you config
 You can customize the Notion database property names to match your existing setup by adding these optional parameters:
 
 ```yaml
-- uses: alxbrla/pr-to-notion@v1.0.0
+- uses: alxbrla/pr-to-notion@v1
   with:
     notion_token: ${{ secrets.NOTION_TOKEN }}
     notion_tasks_db_id: ${{ secrets.NOTION_TICKETS_DB }}
