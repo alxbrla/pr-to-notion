@@ -117,6 +117,8 @@ jobs:
 
 Replace the `notion_property_task_id` value with the ID property name you configured in your Notion TASKS database.
 
+The action runs on Node 24. GitHub-hosted runners support it out of the box; self-hosted runners need version 2.328.0 or later, and cannot be ARM32 or macOS 13.4 and lower.
+
 ## Configuration Options
 
 ### Required Parameters
