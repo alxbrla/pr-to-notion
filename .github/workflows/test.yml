@@ -8,7 +8,7 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - uses: alxbrla/pr-to-notion@v1
+      - uses: alxbrla/pr-to-notion@05e904636341202fcf45bb14ff11c9e0fde50f5d
         with:
           notion_token: ${{ secrets.NOTION_TOKEN }}
           notion_tasks_db_id: ${{ secrets.NOTION_TICKETS_DB }}
