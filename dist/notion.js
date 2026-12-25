@@ -32,19 +32,15 @@ var __importStar = (this && this.__importStar) || (function () {
         return result;
     };
 })();
-var __importDefault = (this && this.__importDefault) || function (mod) {
-    return (mod && mod.__esModule) ? mod : { "default": mod };
-};
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.findTaskUrlInNotion = findTaskUrlInNotion;
 exports.upsertRowInPrLinkDb = upsertRowInPrLinkDb;
 const core = __importStar(require("@actions/core"));
 const github = __importStar(require("@actions/github"));
-const node_fetch_1 = __importDefault(require("node-fetch"));
 const config_1 = require("./config");
 async function fetchWithRateLimit(url, options, retries = 3) {
     for (let attempt = 0; attempt <= retries; attempt++) {
-        const res = await (0, node_fetch_1.default)(url, options);
+        const res = await fetch(url, options);
         if (res.status === 429) {
             const retryAfter = res.headers.get("Retry-After");
             const waitTime = retryAfter ? parseInt(retryAfter, 10) * 1000 : 5000;

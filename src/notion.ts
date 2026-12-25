@@ -1,6 +1,5 @@
 import * as core from "@actions/core";
 import * as github from "@actions/github";
-import fetch from "node-fetch";
 import { getNotionPropertiesConfig } from "./config";
 
 async function fetchWithRateLimit(
